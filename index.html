@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="ru" data-theme="dark" data-static-host>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="13 Студия Детейлинга в Уфе. Тонировка, защита кузова, полировка и тюнинг. Бакалинская, 3. Запись по телефону +7 (917) 771-11-91.">
+  <meta name="theme-color" content="#111110">
+  <title>13 Студия Детейлинга — детейлинг в Уфе</title>
+  <script>
+    try {
+      if (localStorage.getItem('detailing13-theme') === 'light') document.documentElement.dataset.theme = 'light';
+      const accent = localStorage.getItem('detailing13-accent');
+      if (['orange', 'gold', 'green', 'teal', 'blue', 'indigo', 'violet', 'pink', 'silver'].includes(accent)) document.documentElement.dataset.accent = accent;
+    } catch {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Unbounded:wght@500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="13 Студия Детейлинга — главная"><span class="brand-mark" aria-hidden="true">13</span><span class="brand-name" aria-hidden="true">СТУДИЯ<br>ДЕТЕЙЛИНГА</span></a>
+      <nav class="desktop-nav" aria-label="Разделы сайта">
+        <a href="#services">Услуги</a>
+        <a href="#works">Работы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+79177711191">+7 (917) 771-11-91</a>
+        <button class="icon-button theme-toggle" type="button" aria-label="Светлая тема" aria-pressed="false" title="Переключить тему"><span class="sun" aria-hidden="true">☼</span><span class="moon" aria-hidden="true">☾</span></button>
+        <button class="icon-button burger" id="open-menu" type="button" aria-label="Открыть меню" aria-haspopup="dialog" aria-controls="mobile-menu"><span aria-hidden="true"></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="images/photo_2.jpg" width="960" height="1280" alt="" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="signal"></span> Уфа · Бакалинская, 3</p>
+          <h1 id="hero-title">Студия<br>детейлинга<span class="hero-point">.</span></h1>
+          <p class="hero-description">Тонировка, полировка и защита кузова. Тюнинг в стиле AMG и M для вашего автомобиля.</p>
+          <div class="hero-actions">
+            <a class="button button-primary calc-cta" href="#services">Рассчитать стоимость <span aria-hidden="true">↗</span></a>
+            <a class="button button-hero" href="#works">Смотреть работы <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-footer">
+          <a class="hero-rating" href="#reviews"><span class="hero-star" aria-hidden="true">★</span><strong>5,0</strong><span>62 оценки</span></a>
+          <a class="hero-location" href="#contacts">Как нас найти <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="services" aria-labelledby="services-title">
+      <div class="section-intro" data-reveal>
+        <div><p class="eyebrow"><span class="signal"></span> Прайс и запись</p><h2 id="services-title">Услуги</h2></div>
+        <p>Выберите услугу для расчёта или оставьте заявку, чтобы обсудить другие работы с мастером.</p>
+      </div>
+      <div class="service-layout" data-reveal>
+        <div>
+          <ul class="service-list swipe" id="service-list" aria-label="Услуги студии" data-bundle-min="2" data-bundle-percent="0">
+            <li>
+              <label class="service-card">
+                <span class="service-meta">Тюнинг <input type="checkbox" name="service" value="Тюнинг — AMG / M-пакет" data-price="1000" aria-label="Добавить тюнинг AMG / M-пакет"></span>
+                <span class="service-title">AMG / M-пакет</span>
+                <strong class="service-price">1 000 ₽</strong>
+              </label>
+            </li>
+            <li>
+              <article class="service-card service-quote">
+                <span class="service-meta">Стёкла и оптика</span>
+                <h3 class="service-title">Тонировка</h3>
+                <button class="text-button" type="button" data-request="Тонировка">Уточнить стоимость <span aria-hidden="true">↗</span></button>
+              </article>
+            </li>
+            <li>
+              <article class="service-card service-quote">
+                <span class="service-meta">Кузов</span>
+                <h3 class="service-title">Полировка и защита</h3>
+                <button class="text-button" type="button" data-request="Полировка и защита">Уточнить стоимость <span aria-hidden="true">↗</span></button>
+              </article>
+            </li>
+          </ul>
+          <div class="carousel-controls" aria-label="Листать услуги">
+            <button type="button" class="icon-button" data-rail="service-list" data-step="-1" aria-label="Предыдущая услуга">←</button>
+            <button type="button" class="icon-button" data-rail="service-list" data-step="1" aria-label="Следующая услуга">→</button>
+          </div>
+        </div>
+        <aside class="estimate" aria-labelledby="estimate-title">
+          <h3 id="estimate-title">Ваш расчёт</h3>
+          <div class="estimate-values" aria-live="polite">
+            <p class="discount-line"><span>Скидка за комплекс</span><span id="discount">—</span></p>
+            <p class="total-line"><span>Итого</span><output id="total">0 ₽</output></p>
+          </div>
+          <button class="button button-primary" id="order-button" type="button" disabled>Оформить заявку <span aria-hidden="true">↗</span></button>
+          <p class="estimate-note" id="discount-note">Условия комплексной скидки уточняйте у студии.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section works-section" id="works" aria-labelledby="works-title">
+      <div class="wrap">
+        <div class="section-intro" data-reveal>
+          <div><p class="eyebrow"><span class="signal"></span> Фото из бокса</p><h2 id="works-title">Наши работы</h2></div>
+        </div>
+        <div class="gallery" data-reveal>
+          <button type="button" class="gallery-card gallery-main" aria-label="Увеличить фото BMW">
+            <img src="images/photo_1.jpg" width="960" height="1280" alt="Чёрный BMW в боксе студии" loading="lazy">
+            <span class="gallery-caption">BMW <span aria-hidden="true">↗</span></span>
+          </button>
+          <button type="button" class="gallery-card" aria-label="Увеличить фото Porsche">
+            <img src="images/photo_2.jpg" width="960" height="1280" alt="Красный Porsche в боксе студии" loading="lazy">
+            <span class="gallery-caption">Porsche <span aria-hidden="true">↗</span></span>
+          </button>
+          <button type="button" class="gallery-card" aria-label="Увеличить фото Lexus">
+            <img src="images/photo_3.jpg" width="960" height="1280" alt="Белый Lexus в боксе студии" loading="lazy">
+            <span class="gallery-caption">Lexus <span aria-hidden="true">↗</span></span>
+          </button>
+          <button type="button" class="gallery-card gallery-wide" aria-label="Увеличить фото Mercedes-Benz">
+            <img src="images/photo_5.jpg" width="960" height="1280" alt="Чёрный Mercedes-Benz G-класса в боксе студии" loading="lazy">
+            <span class="gallery-caption">Mercedes-Benz <span aria-hidden="true">↗</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="reviews" aria-labelledby="reviews-title">
+      <div class="section-intro" data-reveal>
+        <div><p class="eyebrow"><span class="signal"></span> О студии</p><h2 id="reviews-title">Отзывы клиентов</h2></div>
+        <div class="reviews-rating"><span aria-hidden="true">★</span> <strong>5,0</strong> <span>На основе 62 оценок</span></div>
+      </div>
+      <div data-reveal>
+        <div class="reviews-list swipe" id="reviews-list">
+          <article class="review">
+            <h3>Тонировка стёкол</h3>
+            <blockquote>Сделали тонировку машины в круг со снятием старой пленки безупречно, окна начал открывать сразу, нечего не зажралось, при демонтаже все линии обогрева остались на месте и рабочими, ценник более чем приятный. Советую всем кто ищет цена = качество.</blockquote>
+          </article>
+          <article class="review">
+            <h3>Тонировка стёкол и оптики</h3>
+            <blockquote>Заехал в этот сервис по чистой случайности, был рядом с домом. Решил затонировать окна. Попал к мастеру Динару все сделал четко и быстро. Через пару месяцев записался к нему же для тонировки фар и туманок. В общем доволен результатом. Рекомендую.</blockquote>
+          </article>
+          <article class="review">
+            <h3>Полировка и защита</h3>
+            <blockquote>Заехал к ребятам на полировку и керамику, так сделали комплекс брони и тонировку в подарок , работа выполнена на 10 из 10 вот заехал на проверку оставляю отзыв . Рекомендую.</blockquote>
+          </article>
+        </div>
+        <div class="carousel-controls" aria-label="Листать отзывы">
+          <button type="button" class="icon-button" data-rail="reviews-list" data-step="-1" aria-label="Предыдущий отзыв">←</button>
+          <button type="button" class="icon-button" data-rail="reviews-list" data-step="1" aria-label="Следующий отзыв">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacts" aria-labelledby="contacts-title">
+      <div class="wrap contact-layout" data-reveal>
+        <div class="contact-copy">
+          <p class="eyebrow"><span class="signal"></span> Контакты</p>
+          <h2 id="contacts-title">Приезжайте<br>в студию</h2>
+          <address>
+            <span>Уфа, Бакалинская ул., 3</span>
+            <a href="tel:+79177711191">+7 (917) 771-11-91</a>
+          </address>
+          <p class="contact-hours">Время работы уточняйте по телефону.</p>
+          <div class="contact-actions">
+            <a class="button button-outline" href="https://yandex.ru/maps/?rtext=~Уфа%2C%20Бакалинская%20улица%2C%203&amp;rtt=auto" target="_blank" rel="noopener">Построить маршрут <span aria-hidden="true">↗</span></a>
+            <button class="button button-primary" type="button" data-request>Заказать звонок <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+        <img class="contact-photo" src="images/photo_4.jpg" width="956" height="720" alt="Въезд в 13 Студию Детейлинга на Бакалинской улице" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top" aria-label="13 Студия Детейлинга — наверх"><span class="brand-mark" aria-hidden="true">13</span><span class="brand-name" aria-hidden="true">СТУДИЯ<br>ДЕТЕЙЛИНГА</span></a>
+      <a href="#top">Наверх <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <a class="button button-primary calc-cta mobile-cta" href="#services">Рассчитать стоимость <span aria-hidden="true">↗</span></a>
+
+  <button class="icon-button palette-toggle" type="button" aria-controls="accent-picker" aria-expanded="true" aria-label="Цвет сайта — выбрать акцент"><span aria-hidden="true" class="color-wheel"></span><span>Цвет сайта</span></button>
+  <button type="button" class="button button-primary chat-toggle" id="chat-toggle" aria-controls="assistant" aria-expanded="true" aria-label="Свернуть чат с консультантом" title="Онлайн-консультант">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 3v-4a2 2 0 0 1-1-2V6a2 2 0 0 1 2-2Z"/><path d="M7.5 9h9m-9 4h6"/></svg>
+  </button>
+  <div class="floating-panels">
+  <section class="accent-picker" id="accent-picker" aria-labelledby="accent-title">
+    <fieldset>
+      <legend id="accent-title">Акцентный цвет</legend>
+      <button class="icon-button close-button accent-close" type="button" aria-label="Свернуть палитру">×</button>
+      <p>Выберите цвет кнопок и акцентов сайта.</p>
+      <div class="accent-options">
+        <label title="Красный"><input type="radio" name="accent" value="default" aria-label="Красный" checked><span class="swatch" aria-hidden="true"></span></label>
+        <label title="Оранжевый"><input type="radio" name="accent" value="orange" aria-label="Оранжевый"><span class="swatch" aria-hidden="true"></span></label>
+        <label title="Янтарный"><input type="radio" name="accent" value="gold" aria-label="Янтарный"><span class="swatch" aria-hidden="true"></span></label>
+        <label title="Зелёный"><input type="radio" name="accent" value="green" aria-label="Зелёный"><span class="swatch" aria-hidden="true"></span></label>
+        <label title="Бирюзовый"><input type="radio" name="accent" value="teal" aria-label="Бирюзовый"><span class="swatch" aria-hidden="true"></span></label>
+        <label title="Голубой"><input type="radio" name="accent" value="blue" aria-label="Голубой"><span class="swatch" aria-hidden="true"></span></label>
+        <label title="Синий"><input type="radio" name="accent" value="indigo" aria-label="Синий"><span class="swatch" aria-hidden="true"></span></label>
+        <label title="Фиолетовый"><input type="radio" name="accent" value="violet" aria-label="Фиолетовый"><span class="swatch" aria-hidden="true"></span></label>
+        <label title="Розовый"><input type="radio" name="accent" value="pink" aria-label="Розовый"><span class="swatch" aria-hidden="true"></span></label>
+        <label title="Серебристый"><input type="radio" name="accent" value="silver" aria-label="Серебристый"><span class="swatch" aria-hidden="true"></span></label>
+      </div>
+    </fieldset>
+  </section>
+  <section class="assistant" id="assistant" aria-labelledby="assistant-title">
+    <div class="assistant-header">
+      <span class="brand-mark" aria-hidden="true">13</span>
+      <h2 id="assistant-title">Онлайн-консультант</h2>
+      <button type="button" class="icon-button close-button assistant-close" aria-label="Свернуть чат">×</button>
+    </div>
+    <div class="assistant-log" role="log" aria-label="Сообщения консультанта" tabindex="0">
+      <p class="assistant-intro">Здравствуйте! Чем могу помочь?</p>
+    </div>
+    <p class="assistant-typing" role="status" hidden>Консультант печатает…</p>
+    <div class="assistant-topics" role="group" aria-label="Быстрые вопросы">
+      <button type="button" data-topic="price">Цены</button>
+      <button type="button" data-topic="booking">Записаться</button>
+      <button type="button" data-topic="address">Адрес</button>
+    </div>
+  </section>
+  </div>
+
+  <template id="chat-price">
+    <p>Тюнинг AMG / M-пакет стоит 1 000 ₽. Тонировку, полировку и защиту кузова можно обсудить с мастером.</p>
+    <a href="#services">Открыть прайс и калькулятор ↗</a>
+  </template>
+  <template id="chat-booking">
+    <p>Оставьте имя и телефон. Студия перезвонит, чтобы согласовать время визита.</p>
+    <button class="text-button chat-callback" type="button">Оставить заявку ↗</button>
+    <a href="tel:+79177711191">Позвонить в студию ↗</a>
+  </template>
+  <template id="chat-address">
+    <p>Студия находится в Уфе на Бакалинской улице, 3. Часы работы можно уточнить по телефону.</p>
+    <a href="#contacts">Как проехать ↗</a>
+    <a href="tel:+79177711191">+7 (917) 771-11-91</a>
+  </template>
+
+  <dialog id="mobile-menu" class="mobile-menu" aria-label="Меню сайта">
+    <div class="menu-top">
+      <span class="brand" aria-hidden="true"><span class="brand-mark">13</span><span class="brand-name">СТУДИЯ<br>ДЕТЕЙЛИНГА</span></span>
+      <button type="button" class="icon-button close-button" data-close aria-label="Закрыть меню">×</button>
+    </div>
+    <nav aria-label="Разделы сайта">
+      <a href="#services">Услуги <span aria-hidden="true">↗</span></a>
+      <a href="#works">Работы <span aria-hidden="true">↗</span></a>
+      <a href="#reviews">Отзывы <span aria-hidden="true">↗</span></a>
+      <a href="#contacts">Контакты <span aria-hidden="true">↗</span></a>
+    </nav>
+    <a class="menu-phone" href="tel:+79177711191">+7 (917) 771-11-91</a>
+  </dialog>
+
+  <dialog id="request-dialog" class="request-dialog" aria-labelledby="request-title">
+    <div class="dialog-inner">
+      <button type="button" class="icon-button close-button" data-close aria-label="Закрыть заявку">×</button>
+      <p class="eyebrow"><span class="signal"></span> 13 Студия Детейлинга</p>
+      <h2 id="request-title">Оформить заявку</h2>
+      <p id="request-summary"></p>
+      <p class="form-note" id="static-contact" hidden>Для записи и уточнения стоимости позвоните в студию.</p><a class="button button-primary" id="static-phone" href="tel:+79177711191" hidden>Позвонить в студию <span aria-hidden="true">↗</span></a><form id="request-form">
+        <label>Имя <input name="client_name" autocomplete="name" placeholder="Как к вам обращаться" maxlength="100" required></label>
+        <label>Телефон <input type="tel" name="client_phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" maxlength="30" required></label>
+        <p class="form-note">Имя и телефон нужны, чтобы студия могла связаться с вами по заявке.</p>
+        <button type="submit" class="button button-primary">Отправить заявку <span aria-hidden="true">↗</span></button>
+        <p class="form-status" role="status"></p>
+        <a class="form-phone" href="tel:+79177711191" hidden>Позвонить в студию ↗</a>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog id="photo-dialog" class="photo-dialog" aria-label="Фотография из студии">
+    <button type="button" class="icon-button close-button" data-close aria-label="Закрыть фото">×</button>
+    <img alt="">
+  </dialog>
+
+  <script>
+    const root = document.documentElement;
+    const themeButton = document.querySelector('.theme-toggle');
+    const themeColor = document.querySelector('meta[name="theme-color"]');
+
+    function updateTheme(theme) {
+      root.dataset.theme = theme;
+      themeButton.setAttribute('aria-pressed', String(theme === 'light'));
+      themeColor.content = theme === 'light' ? '#f5f2ee' : '#111110';
+    }
+
+    updateTheme(root.dataset.theme);
+    themeButton.addEventListener('click', () => {
+      const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      updateTheme(theme);
+      try { localStorage.setItem('detailing13-theme', theme); } catch {}
+    });
+
+    const accentPicker = document.querySelector('#accent-picker');
+    const paletteToggle = document.querySelector('.palette-toggle');
+    const paletteClose = accentPicker.querySelector('.accent-close');
+    const savedAccent = root.dataset.accent || 'default';
+    accentPicker.querySelectorAll('input').forEach(input => { input.checked = input.value === savedAccent; });
+    accentPicker.addEventListener('change', event => {
+      const accent = event.target.value;
+      if (accent === 'default') delete root.dataset.accent;
+      else root.dataset.accent = accent;
+      try { localStorage.setItem('detailing13-accent', accent); } catch {}
+    });
+    function setPaletteOpen(open) {
+      accentPicker.hidden = !open;
+      paletteToggle.setAttribute('aria-expanded', String(open));
+      const focusTarget = open ? accentPicker.querySelector('input:checked') : paletteToggle;
+      focusTarget.focus({ preventScroll: true });
+    }
+
+    paletteToggle.addEventListener('click', () => setPaletteOpen(accentPicker.hidden));
+    paletteClose.addEventListener('click', () => setPaletteOpen(false));
+    accentPicker.addEventListener('keydown', event => {
+      if (event.key === 'Escape') setPaletteOpen(false);
+    });
+
+    const menu = document.querySelector('#mobile-menu');
+    document.querySelector('#open-menu').addEventListener('click', () => menu.showModal());
+    menu.querySelectorAll('a[href^="#"]').forEach(link => link.addEventListener('click', () => menu.close()));
+    window.matchMedia('(min-width: 821px)').addEventListener('change', event => {
+      if (event.matches && menu.open) menu.close();
+    });
+    document.querySelectorAll('[data-close]').forEach(button => {
+      button.addEventListener('click', () => button.closest('dialog').close());
+    });
+    document.querySelectorAll('dialog:not(.mobile-menu)').forEach(dialog => {
+      dialog.addEventListener('click', event => {
+        if (event.target !== dialog) return;
+        const bounds = dialog.getBoundingClientRect();
+        if (event.clientX < bounds.left || event.clientX > bounds.right ||
+            event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
+      });
+    });
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if ('IntersectionObserver' in window && !reduceMotion.matches) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.remove('reveal-pending');
+          observer.unobserve(entry.target);
+        });
+      }, { rootMargin: '0px 0px -24px' });
+      document.querySelectorAll('[data-reveal]').forEach(element => {
+        element.classList.add('reveal-pending');
+        observer.observe(element);
+      });
+    }
+
+    document.querySelectorAll('.carousel-controls').forEach(controls => {
+      const [previous, next] = controls.querySelectorAll('button');
+      const rail = document.getElementById(previous.dataset.rail);
+      const updateControls = () => {
+        previous.disabled = rail.scrollLeft <= 2;
+        next.disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 2;
+      };
+      [previous, next].forEach(button => button.addEventListener('click', () => {
+        const [first, second] = rail.children;
+        const step = second.offsetLeft - first.offsetLeft;
+        rail.scrollBy({ left: step * Number(button.dataset.step), behavior: reduceMotion.matches ? 'instant' : 'smooth' });
+      }));
+      rail.addEventListener('scroll', updateControls, { passive: true });
+      window.addEventListener('resize', updateControls);
+      updateControls();
+    });
+
+    const photoDialog = document.querySelector('#photo-dialog');
+    const enlargedPhoto = photoDialog.querySelector('img');
+    document.querySelectorAll('.gallery-card').forEach(button => {
+      button.addEventListener('click', () => {
+        const thumbnail = button.querySelector('img');
+        enlargedPhoto.src = thumbnail.src;
+        enlargedPhoto.alt = thumbnail.alt;
+        photoDialog.showModal();
+      });
+    });
+
+    const serviceList = document.querySelector('#service-list');
+    const orderButton = document.querySelector('#order-button');
+    const total = document.querySelector('#total');
+    const discount = document.querySelector('#discount');
+    const discountNote = document.querySelector('#discount-note');
+    const formatPrice = new Intl.NumberFormat('ru-RU', { style: 'currency', currency: 'RUB', maximumFractionDigits: 0 });
+    const bundleMin = Number(serviceList.dataset.bundleMin);
+    const bundlePercent = Number(serviceList.dataset.bundlePercent);
+
+    function calculate() {
+      const selected = [...serviceList.querySelectorAll('input[data-price]:checked')];
+      const subtotal = selected.reduce((sum, item) => sum + Number(item.dataset.price), 0);
+      const savings = selected.length >= bundleMin ? Math.round(subtotal * bundlePercent / 100) : 0;
+      return { services: selected.map(item => item.value), price: subtotal - savings, savings };
+    }
+
+    function renderEstimate() {
+      const estimate = calculate();
+      total.value = formatPrice.format(estimate.price);
+      discount.textContent = estimate.savings ? '−' + formatPrice.format(estimate.savings) : '—';
+      orderButton.disabled = estimate.services.length === 0;
+    }
+
+    if (bundlePercent > 0) discountNote.textContent = `Скидка ${bundlePercent}% при выборе от ${bundleMin} услуг с указанной ценой.`;
+    serviceList.addEventListener('change', renderEstimate);
+    window.addEventListener('pageshow', renderEstimate);
+    renderEstimate();
+
+    const requestDialog = document.querySelector('#request-dialog');
+    const requestTitle = document.querySelector('#request-title');
+    const requestSummary = document.querySelector('#request-summary');
+    const form = document.querySelector('#request-form');
+    const submit = form.querySelector('button[type="submit"]');
+    const status = form.querySelector('.form-status');
+    const phoneLink = form.querySelector('.form-phone');
+    const nameInput = form.elements.client_name;
+    const phoneInput = form.elements.client_phone;
+    let activeOrder;
+
+    function openRequest(services, price, isEstimate = false) {
+      if (submit.disabled) return;
+      if (root.hasAttribute('data-static-host')) {
+        requestTitle.textContent = 'Связаться со студией';
+        requestSummary.textContent = services.join(', ') + (isEstimate ? ' · ' + formatPrice.format(price) : '');
+        form.hidden = true;
+        document.querySelector('#static-contact').hidden = false;
+        document.querySelector('#static-phone').hidden = false;
+        requestDialog.showModal();
+        return;
+      }
+      activeOrder = { services, price };
+      requestTitle.textContent = isEstimate ? 'Оформить заявку' : services.length ? 'Уточнить стоимость' : 'Заказать звонок';
+      requestSummary.textContent = services.length ? services.join(', ') + (isEstimate ? ' · ' + formatPrice.format(price) : '') : 'Оставьте контактные данные. Мы перезвоним вам.';
+      status.textContent = '';
+      phoneLink.hidden = true;
+      requestDialog.showModal();
+    }
+
+    orderButton.addEventListener('click', () => {
+      const estimate = calculate();
+      openRequest(estimate.services, estimate.price, true);
+    });
+    document.querySelectorAll('[data-request]').forEach(button => {
+      button.addEventListener('click', () => openRequest(button.dataset.request ? [button.dataset.request] : [], 0));
+    });
+
+    const chat = document.querySelector('#assistant');
+    const chatToggle = document.querySelector('#chat-toggle');
+    const chatClose = chat.querySelector('.assistant-close');
+    const chatLog = chat.querySelector('.assistant-log');
+    const chatTyping = chat.querySelector('.assistant-typing');
+    const chatTopics = chat.querySelector('.assistant-topics');
+    const questions = {
+      price: 'Сколько стоит детейлинг?',
+      booking: 'Как записаться на визит?',
+      address: 'Где находится студия?'
+    };
+
+    function scrollChatToLatest() {
+      chatLog.scrollTop = chatLog.scrollHeight;
+    }
+
+    function setChatOpen(open) {
+      chat.hidden = !open;
+      chatToggle.setAttribute('aria-expanded', String(open));
+      chatToggle.setAttribute('aria-label', (open ? 'Свернуть' : 'Открыть') + ' чат с консультантом');
+      if (open) {
+        chatClose.focus({ preventScroll: true });
+        scrollChatToLatest();
+      } else {
+        chatToggle.focus({ preventScroll: true });
+      }
+    }
+
+    chatToggle.addEventListener('click', () => setChatOpen(chat.hidden));
+    chatClose.addEventListener('click', () => setChatOpen(false));
+    chat.addEventListener('keydown', event => {
+      if (event.key === 'Escape') setChatOpen(false);
+    });
+    chatTopics.addEventListener('click', event => {
+      const button = event.target.closest('button[data-topic]');
+      if (!button || !chatTyping.hidden) return;
+      const topic = button.dataset.topic;
+      const question = document.createElement('p');
+      question.className = 'chat-message chat-message-user';
+      question.textContent = questions[topic];
+      chatLog.append(question);
+      chatTyping.hidden = false;
+      chatTopics.querySelectorAll('button').forEach(choice => choice.setAttribute('aria-disabled', 'true'));
+      scrollChatToLatest();
+
+      window.setTimeout(() => {
+        const answer = document.createElement('div');
+        answer.className = 'chat-message';
+        answer.append(document.getElementById('chat-' + topic).content.cloneNode(true));
+        chatLog.append(answer);
+        chatTyping.hidden = true;
+        chatTopics.querySelectorAll('button').forEach(choice => choice.removeAttribute('aria-disabled'));
+        scrollChatToLatest();
+      }, 650);
+    });
+    chatLog.addEventListener('click', event => {
+      if (event.target.closest('.chat-callback')) {
+        setChatOpen(false);
+        openRequest([], 0);
+      } else if (event.target.closest('a[href^="#"]')) {
+        setChatOpen(false);
+      }
+    });
+
+    [nameInput, phoneInput].forEach(input => input.addEventListener('input', () => input.setCustomValidity('')));
+
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (submit.disabled || !activeOrder) return;
+      const name = nameInput.value.trim();
+      const digits = phoneInput.value.replace(/\D/g, '');
+      const validPhone = /^[+\d\s().-]+$/.test(phoneInput.value) && /^(?:[78]\d{10}|\d{10})$/.test(digits);
+      nameInput.setCustomValidity(name ? '' : 'Введите имя.');
+      phoneInput.setCustomValidity(validPhone ? '' : 'Введите номер телефона, например +7 (900) 000-00-00.');
+      if (!form.reportValidity()) return;
+
+      const payload = {
+        company_name: '13 Студия Детейлинга',
+        client_name: name,
+        client_phone: '+7' + digits.slice(-10),
+        services: activeOrder.services,
+        total_price: activeOrder.price
+      };
+
+      submit.disabled = true;
+      status.textContent = 'Отправляем заявку…';
+      phoneLink.hidden = true;
+
+      try {
+        const response = await fetch('/api/leads/send_order_notification', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+          signal: AbortSignal.timeout(15000)
+        });
+        if (!response.ok || response.headers.get('Content-Type')?.includes('text/html')) throw new Error('Request failed');
+        const result = await response.json().catch(() => null);
+        if (result?.success === false || result?.ok === false || result?.error) throw new Error('Delivery failed');
+        form.reset();
+        status.textContent = 'Заявка отправлена. Мы свяжемся с вами.';
+      } catch {
+        status.textContent = 'Отправка не подтверждена. Попробуйте ещё раз или позвоните в студию.';
+        phoneLink.hidden = false;
+      } finally {
+        submit.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
